@@ -51,8 +51,7 @@ Its purpose is to accurately name the system as it currently operates, identify 
 - Conservative probabilistic framing throughout
 - Explicit scope limitations and falsifiable claims
 
-AI tools were used for drafting and editing assistance.  
-All analysis, framing, conclusions, and final structure are the author's own.
+Drafting and editorial assistance tools were used. All analytical claims, structure, and final wording are author-controlled.
 
 ---
 
@@ -75,13 +74,15 @@ probabilistic-identity-security-analysis/
 │   ├── APPENDICES.md
 │   └── Security Analysis Probabilistic Identity Infrastructure.pdf
 ├── artifacts/
-│   ├── diagrams/
-│   └── tables/
+│   └── reference_materials.md
 ├── PORTFOLIO_SUMMARY.md
 ├── README.md
 ├── LICENSE.md
 └── .gitignore
 ```
+
+**How to read this:**  
+Start with `PORTFOLIO_SUMMARY.md`, then `report/PROBABILISTIC_IDENTITY_SECURITY_ANALYSIS_v1.md`, then `report/APPENDICES.md`.
 
 | Directory | Contents |
 |-----------|----------|
@@ -96,3 +97,11 @@ probabilistic-identity-security-analysis/
 
 Released under [CC BY 4.0](LICENSE.md) for review and discussion.  
 No warranty is expressed or implied.
+
+---
+
+## Revision History
+
+| Version | Date | Notes |
+|---------|------|-------|
+| v1.0 | December 2025 | Initial public release |

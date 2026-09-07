@@ -82,14 +82,16 @@ probabilistic-identity-security-analysis/
 ```
 
 **How to read this:**  
-Start with `PORTFOLIO_SUMMARY.md`, then `report/PROBABILISTIC_IDENTITY_SECURITY_ANALYSIS_v1.md`, then `report/APPENDICES.md`.
+Start with the [portfolio summary](PORTFOLIO_SUMMARY.md), then the [full report](report/PROBABILISTIC_IDENTITY_SECURITY_ANALYSIS_v1.md), then the [appendices](report/APPENDICES.md).
+
+The full report is also available as a [PDF](report/Security%20Analysis%20Probabilistic%20Identity%20Infrastructure.pdf).
 
 | Directory | Contents |
 |-----------|----------|
-| `/report/` | Full security analysis, appendices, and PDF |
-| `/artifacts/` | Supporting tables, diagrams, and reference material |
-| `PORTFOLIO_SUMMARY.md` | High-level summary for reviewers |
-| `README.md` | Scope, methodology, and framing |
+| [report/](report/) | Full security analysis, appendices, and PDF |
+| [artifacts/](artifacts/) | Supporting tables, diagrams, and reference material |
+| [PORTFOLIO_SUMMARY.md](PORTFOLIO_SUMMARY.md) | High-level summary for reviewers |
+| [README.md](README.md) | Scope, methodology, and framing |
 
 ---
 
